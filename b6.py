@@ -1,0 +1,5 @@
+soThapPhan = input("Nhap mot chuoi so thap phan")
+soThuc = float(soThapPhan)
+round_soThuc = round(soThuc, 1)
+soNguyen = int(round_soThuc)
+print("Số sau khi làm tròn và chuyển thành số nguyên: ", soNguyen)
